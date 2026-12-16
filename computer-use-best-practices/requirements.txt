@@ -21,7 +21,7 @@ blinker==1.9.0 ; sys_platform == 'darwin'
     # via streamlit
 cachetools==7.0.5 ; sys_platform == 'darwin'
     # via streamlit
-certifi==2026.2.25 ; sys_platform == 'darwin'
+certifi==2026.10.18 ; sys_platform == 'darwin'
     # via
     #   httpcore
     #   httpx
