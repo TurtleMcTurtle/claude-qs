@@ -140,7 +140,7 @@ referencing==0.37.0 ; sys_platform == 'darwin'
     # via
     #   jsonschema
     #   jsonschema-specifications
-requests==2.32.5 ; sys_platform == 'darwin'
+requests==2.33.0 ; sys_platform == 'darwin'
     # via streamlit
 rpds-py==0.30.0 ; sys_platform == 'darwin'
     # via
